@@ -1,7 +1,7 @@
 {
   "name": "@xeumingproject/beilyss",
   "type": "module",
-  "version": "8.0.0",
+  "version": "8.0.1",
   "description": "Beilyss (XEU MING) - WhatsApp Web library for Node.js. Fork of Baileys with communities, interop, privacy, GraphQL, passkey and message-builder socket layers, SQLite store, and auto follow channel.",
   "keywords": [
     "baileys",
@@ -65,7 +65,8 @@
     "pino": "^9.6",
     "protobufjs": "^7.5.6",
     "whatsapp-rust-bridge": "0.5.4",
-    "ws": "^8.13.0"
+    "ws": "^8.13.0",
+    "@wppconnect/wa-proto": "2.3000.1058800092"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.1",
