@@ -146,3 +146,10 @@ Beilyss is built on the work of the Baileys community:
 - [NazCodexID/NxBaileys](https://github.com/NazCodexID/NxBaileys) (PouCode) — base used for this release
 
 Licensed under MIT. See `LICENSE`.
+
+## WAProto source
+
+Beilyss now consumes the generated protobuf runtime from `@wppconnect/wa-proto` (pinned to `2.3000.1058800092`).
+The local `WAProto/index.js` keeps Beilyss' existing `proto` export name by aliasing the upstream `waproto` namespace.
+After changing the pinned WAProto release, run `npm install` and then `npm run test:proto` plus `npm run test:all`.
+`npm run gen:protobuf` synchronizes the checked-in schema and declaration bridge from the installed package; it does not re-extract WhatsApp Web bundles.
