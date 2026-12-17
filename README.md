@@ -1,21 +1,6 @@
-<div align="center">
-  <video src="https://files.catbox.moe/rfkedu.mp4" width="100%" controls autoplay muted loop playsinline>
-    Browser kamu tidak mendukung pemutaran video.
-  </video>
-</div>
+# Beilyss (XEU MING)
 
-<div align='center'>Beilyss (XEU MING)</div>
-
-<p align="center">
-  <img src="https://ganga--link--ghhzdp9sv8hk.code.run/i/zpmk7pic40.jpg" width="180" alt="Beilyss (XEU MING)"/>
-</p>
-
----
 <div align='center'>
-
-![license](https://img.shields.io/badge/license-MIT-blue.svg)
-![source](https://img.shields.io/badge/source-GitHub-black.svg)
-![node](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)
 
 Pustaka WebSockets untuk berinteraksi dengan WhatsApp Web, dikelola dengan merek Beilyss (XEU MING).
 Proyek ini merupakan fork yang dibangun di atas Baileys oleh WhiskeySockets.
@@ -23,7 +8,6 @@ Proyek ini merupakan fork yang dibangun di atas Baileys oleh WhiskeySockets.
 </div>
 
 ---
-```markdown
 ## Daftar Isi
 
 - [Instalasi](#instalasi)
@@ -752,4 +736,4 @@ npm test
 
 `test:unit` menjalankan pengujian fitur yang tidak memerlukan koneksi WhatsApp dan tidak mengimpor entry point utama. `test:integration` memeriksa entry point package, transport, dan skema protobuf; pengujian ini membutuhkan seluruh dependensi runtime. `npm test` tetap menjalankan suite lengkap.
 
-Jika `npm install` gagal, jangan menghapus dependensi inti untuk memaksa test lulus. Periksa koneksi registry npm, akses Git untuk dependency `libsignal`, lalu ulangi instalasi sebelum menjalankan integration test.
+Jika `npm install` gagal, jangan menghapus dependensi inti untuk memaksa test lulus. Periksa koneksi registry npm, akses Git untuk dependency `libsignal`, lalu ulangi instalasi sebelum menjalankomoan integration test.
